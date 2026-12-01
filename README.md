@@ -43,3 +43,13 @@ make docs
 ``` shell
 
 ```
+
+## PharmaFlow AI – Project Submission
+
+**Live Application:** https://pharmaflow-ai-deployed.lovable.app
+
+**Source Code:** [PharmaFlow AI](./code/)
+
+**Software Requirements Specification:** [SRS Documentation](./code/output/srs/)
+
+The application source code is available in the `code/` directory, including frontend templates, backend modules, Django configuration, static assets and test cases.
