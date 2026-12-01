@@ -43,3 +43,9 @@ make docs
 ``` shell
 
 ```
+
+## Live Deployment
+
+Access the deployed PharmaFlow AI application:
+
+https://pharmaflow-ai-deployed.lovable.app

@@ -1,7 +1,7 @@
-## Python.gitignore
+﻿## Python.gitignore
 ## ----------------------------------------------------
 
-﻿assets/icons/
+∩╗┐assets/icons/
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
@@ -466,3 +466,26 @@ TSWLatexianTemp*
 # Uncomment the next line to have this generated file ignored.
 #*Notes.bib
  
+
+# --- Python ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# --- Django ---------------------------------------------------------------
+db.sqlite3
+db.sqlite3-journal
+/staticfiles/
+/media/
+*.log
+
+# --- Environment ----------------------------------------------------------
+.env
+
+# --- Editors / OS ---------------------------------------------------------
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
